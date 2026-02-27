@@ -1,0 +1,21 @@
+{
+	"name": "queues-example",
+	"version": "0.0.0",
+	"devDependencies": {
+		"@cloudflare/workers-types": "^4.20230321.0",
+		"typescript": "^5.0.3",
+		"vitest": "^4.0.16",
+		"wrangler": "4.64.0"
+	},
+	"private": true,
+	"scripts": {
+		"start": "wrangler dev --experimental-local",
+		"deploy": "wrangler publish",
+		"test": "vitest",
+		"start-persist": "wrangler dev --local --persist-to ./data",
+		"replit-run-command": "npm run start"
+	},
+	"dependencies": {
+		"@phamlengoson/otel-cf-workers": "^1.0.0-rc.52"
+	}
+}

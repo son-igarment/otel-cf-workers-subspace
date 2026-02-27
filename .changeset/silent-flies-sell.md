@@ -1,0 +1,5 @@
+---
+'@phamlengoson/otel-cf-workers': patch
+---
+
+chore: Update @cloudflare/workers-types
